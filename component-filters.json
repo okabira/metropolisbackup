@@ -1,0 +1,242 @@
+[
+  {
+    "id": "main",
+    "components": [
+      "section",
+      "header-section"
+    ]
+  },
+  {
+    "id": "section",
+    "components": [
+      "accordion",
+      "text",
+      "image",
+      "button",
+      "title",
+      "hero",
+      "banner",
+      "cards",
+      "carousel",
+      "columns",
+      "customer-stories",
+      "embed",
+      "fragment",
+      "form",
+      "hero",
+      "image",
+      "logo-set",
+      "quote",
+      "search",
+      "section-title",
+      "tabs",
+      "table",
+      "text",
+      "title",
+      "video",
+      "numeralia",
+      "product-cards",
+      "sp-table",
+      "speaker-cards",
+      "content-module",
+      "cta-block",
+      "tag",
+      "logo-strip",
+      "embed-form",
+      "media-module",
+      "insights-card",
+      "contact-details",
+      "search-results",
+      "no-search-results",
+      "embed-adaptive-form",
+      "dynamic-module",
+      "experts-card",
+      "overview"
+    ]
+  },
+  {
+    "id": "header-section",
+    "components": [
+      "header-logo",
+      "header-contact",
+      "header-login",
+      "header-search",
+      "header-menu-item",
+      "header-nav-child"
+    ]
+  },
+  {
+    "id": "accordion",
+    "components": [
+      "accordion-item"
+    ]
+  },
+  {
+    "id": "cards",
+    "components": [
+      "card"
+    ]
+  },
+  {
+    "id": "carousel",
+    "components": [
+      "carousel-item"
+    ]
+  },
+  {
+    "id": "columns",
+    "components": [
+      "column"
+    ]
+  },
+  {
+    "id": "column",
+    "components": [
+      "text",
+      "image",
+      "button",
+      "title"
+    ]
+  },
+  {
+    "id": "customer-stories",
+    "components": [
+      "customer-story"
+    ]
+  },
+  {
+    "id": "experts-card",
+    "components": [
+      "experts-card-item"
+    ]
+  },
+  {
+    "id": "form",
+    "components": [
+      "captcha",
+      "checkbox",
+      "checkbox-group",
+      "date-input",
+      "drop-down",
+      "email",
+      "file-input",
+      "form-accordion",
+      "form-button",
+      "form-fragment",
+      "form-image",
+      "form-modal",
+      "form-reset-button",
+      "form-submit-button",
+      "number-input",
+      "panel",
+      "password",
+      "plain-text",
+      "radio-group",
+      "rating",
+      "telephone-input",
+      "text-input",
+      "tnc",
+      "wizard",
+      "range"
+    ]
+  },
+  {
+    "id": "nav-section",
+    "components": [
+      "header-section"
+    ]
+  },
+  {
+    "id": "header-menu-item",
+    "components": [
+      "header-nav-child"
+    ]
+  },
+  {
+    "id": "hero",
+    "components": [
+      "hero"
+    ]
+  },
+  {
+    "id": "insights-card",
+    "components": [
+      "insights-card-item"
+    ]
+  },
+  {
+    "id": "logo-set",
+    "components": [
+      "logo-set"
+    ]
+  },
+  {
+    "id": "logo-strip",
+    "components": [
+      "logo-strip-item"
+    ]
+  },
+  {
+    "id": "media-module",
+    "components": [
+      "media-module"
+    ]
+  },
+  {
+    "id": "product-cards",
+    "components": [
+      "product-card"
+    ]
+  },
+  {
+    "id": "sp-table",
+    "components": [
+      "sp-table-item"
+    ]
+  },
+  {
+    "id": "speaker-cards",
+    "components": [
+      "speaker-card"
+    ]
+  },
+  {
+    "id": "table",
+    "components": [
+      "table-row"
+    ]
+  },
+  {
+    "id": "table-2-columns",
+    "components": [
+      "table-col-2"
+    ]
+  },
+  {
+    "id": "table-3-columns",
+    "components": [
+      "table-col-3"
+    ]
+  },
+  {
+    "id": "table-4-columns",
+    "components": [
+      "table-col-4"
+    ]
+  },
+  {
+    "id": "tabs",
+    "components": [
+      "tabs-item",
+      "tabs-toc-item"
+    ]
+  },
+  {
+    "id": "tag",
+    "components": []
+  },
+  {
+    "id": "video",
+    "components": []
+  }
+]

@@ -1,0 +1,55 @@
+.banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-sizing: border-box;
+  }
+  
+  .banner .banner-icon {
+    margin-bottom: var(--spacing-800);
+  }
+  
+  .banner .banner-icon picture,
+  .banner .banner-icon img {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+  }
+  
+  .banner .banner-eyebrow {
+    margin-bottom: var(--spacing-600);
+  }
+  
+  .banner h1,
+  .banner h2,
+  .banner h3,
+  .banner h4,
+  .banner h5,
+  .banner h6 {
+    margin-bottom: var(--spacing-600);
+  }
+  
+  .banner .banner-cta .button {
+    margin-top: var(--spacing-800);
+  }
+
+  .banner .banner-cta .button::before {
+    content: '';
+    display: inline-block;
+    width: var(--icon-size-xsm, 16px);
+    height: var(--icon-size-xsm, 16px);
+    margin-right: 3px;
+    vertical-align: middle;
+    background: url('../../icons/download.svg') center / contain no-repeat;
+  }
+
+  .banner .banner-cta .button.primary::before {
+    filter: brightness(0) invert(1);
+  }
+ 
+  .banner .banner-cta .button:hover::before,
+  .banner .banner-cta .button:focus::before,
+  .banner .banner-cta .button:focus-visible::before {
+    filter: brightness(0) invert(1);
+  }

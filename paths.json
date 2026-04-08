@@ -1,0 +1,14 @@
+{
+  "mappings": [
+    "/content/mobility-global/:/",
+    "/content/mobility-global/metadata:/metadata.json",
+    "/content/mobility-global/configuration:/.helix/config.json"
+  ],
+  "includes": [
+    "/content/mobility-global/metropolis/main",
+    "/content/dam/mobilityglobal",
+    "/content/forms/af/mobility-global",
+    "/content/mobility-global/taxonomy:/taxonomy.json",
+    "/content/mobilityglobal/taxonomy:/taxonomy.json"
+  ]
+}
